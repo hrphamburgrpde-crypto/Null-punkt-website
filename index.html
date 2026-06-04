@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Null Punkt - Discord Bot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="glow glow-a"></div>
+  <div class="glow glow-b"></div>
+
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-logo">NP</span>
+      <span>Null Punkt</span>
+    </a>
+    <nav>
+      <a href="#status">Status</a>
+      <a href="#features">Features</a>
+      <a href="#security">Security</a>
+      <a href="#premium">Premium</a>
+      <a href="#commands">Commands</a>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <span class="pill">Moderation • Security • Premium • Community</span>
+      <h1>Null Punkt</h1>
+      <p>
+        Ein moderner Discord-Bot für Serververwaltung, Moderation, Sicherheit,
+        Verifizierung, Backups, AutoMod, Premium-Funktionen und Community-Systeme.
+      </p>
+      <div class="hero-actions">
+        <a class="button primary" href="#status">Live Status</a>
+        <a class="button ghost" href="#features">Features ansehen</a>
+      </div>
+    </div>
+
+    <div class="dashboard">
+      <div class="dashboard-head">
+        <span class="live-dot"></span>
+        <span>System Online</span>
+      </div>
+      <div class="big-number">99.9%</div>
+      <p>Uptime Zielwert</p>
+      <div class="mini-grid">
+        <div><b>24/7</b><span>Hosting</span></div>
+        <div><b>MongoDB</b><span>Datenbank</span></div>
+        <div><b>Premium</b><span>Aktiv</span></div>
+        <div><b>Security</b><span>Überwachung</span></div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section id="status" class="section">
+      <div class="section-head">
+        <span class="eyebrow">Status</span>
+        <h2>Bot Uptime & Systemstatus</h2>
+        <p>Diese Status-Anzeige ist als Website-Dashboard gestaltet. Echte Live-Werte können später über eine API angebunden werden.</p>
+      </div>
+
+      <div class="status-grid">
+        <div class="status-card ok">
+          <span class="status-light"></span>
+          <h3>Bot</h3>
+          <p>Online</p>
+          <strong>Operational</strong>
+        </div>
+        <div class="status-card ok">
+          <span class="status-light"></span>
+          <h3>Datenbank</h3>
+          <p>MongoDB verbunden</p>
+          <strong>Stable</strong>
+        </div>
+        <div class="status-card ok">
+          <span class="status-light"></span>
+          <h3>Commands</h3>
+          <p>Slash Commands aktiv</p>
+          <strong>Ready</strong>
+        </div>
+        <div class="status-card warn">
+          <span class="status-light"></span>
+          <h3>Updates</h3>
+          <p>Regelmäßige Verbesserungen</p>
+          <strong>Maintained</strong>
+        </div>
+      </div>
+
+      <div class="uptime-panel">
+        <div>
+          <h3>Uptime Verlauf</h3>
+          <p>Letzte 30 Tage</p>
+        </div>
+        <div class="uptime-bars">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="section-head">
+        <span class="eyebrow">Features</span>
+        <h2>Alles für deinen Discord Server</h2>
+        <p>Null Punkt kombiniert viele wichtige Systeme in einem Bot.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card"><h3>Moderation</h3><p>Ban, Kick, Timeout, Warns, Warn-Liste, Warn entfernen und Warn-Einsprüche.</p></article>
+        <article class="card"><h3>Verify System</h3><p>Verifizierung mit Rollen hinzufügen/entfernen, Captcha und Schutz gegen doppelte Verifizierung.</p></article>
+        <article class="card"><h3>Ticket System</h3><p>Ticket-Panels, Support-Struktur und Verwaltung für Community-Support.</p></article>
+        <article class="card"><h3>Bewerbungs System</h3><p>Einrichtung von Bewerbungsprozessen für Team, Support oder andere Rollen.</p></article>
+        <article class="card"><h3>Schicht System</h3><p>Einchecken, Auschecken, Schichtzeiten, Time-Leaderboard und Anti-Offline-Farming.</p></article>
+        <article class="card"><h3>Send Embed</h3><p>Eigene Embeds per Modal erstellen, Farben wählen und optional Rollen, Member oder everyone pingen.</p></article>
+      </div>
+    </section>
+
+    <section id="security" class="section split">
+      <div>
+        <span class="eyebrow">Security</span>
+        <h2>Premium Security Paket</h2>
+        <p>
+          Security Alerts und Admin Lock helfen dabei, gefährliche Aktionen auf dem Server
+          schneller zu erkennen und teilweise automatisch zu blockieren.
+        </p>
+      </div>
+      <div class="terminal-card">
+        <div class="terminal-top"><span></span><span></span><span></span></div>
+        <pre>SECURITY ALERT
+Action: Role Created
+Executor: Unknown Admin
+Admin Lock: Blocked
+
+SYSTEM:
+Security Alerts active
+Owner DM enabled
+Log channel connected</pre>
+      </div>
+    </section>
+
+    <section id="premium" class="section premium-section">
+      <div class="section-head">
+        <span class="eyebrow">Premium</span>
+        <h2>Mehr Kontrolle für besondere Server</h2>
+        <p>Premium-Codes können erstellt, limitiert und eingelöst werden.</p>
+      </div>
+
+      <div class="pricing">
+        <div class="price-card">
+          <h3>Standard</h3>
+          <p>Grundfunktionen für Communitys.</p>
+          <ul><li>Moderation</li><li>Verify</li><li>Tickets</li><li>AutoMod</li></ul>
+        </div>
+        <div class="price-card featured">
+          <span class="tag">Empfohlen</span>
+          <h3>Premium</h3>
+          <p>Security, Serverliste und besondere Vorteile.</p>
+          <ul><li>Premium Codes</li><li>Premium Server Liste</li><li>Security Alerts</li><li>Admin Lock</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="commands" class="section">
+      <div class="section-head">
+        <span class="eyebrow">Commands</span>
+        <h2>Command Übersicht</h2>
+        <p>Eine Auswahl der wichtigsten Slash-Commands von Null Punkt.</p>
+      </div>
+
+      <div class="command-grid">
+        <div class="command-box"><h3>Moderation</h3><code>/ban</code><code>/kick</code><code>/timeout</code><code>/warn</code><code>/warnings</code><code>/remove-warn</code></div>
+        <div class="command-box"><h3>Setup</h3><code>/setup-verify</code><code>/setup-ticket</code><code>/setup-automod</code><code>/setup-security-alerts</code><code>/setup-welcome</code><code>/setup-goodbye</code></div>
+        <div class="command-box"><h3>Backup</h3><code>/backup-create</code><code>/backup-load</code><code>/backup-list</code><code>/backup-delete</code><code>/setup-autobackup</code></div>
+        <div class="command-box"><h3>Premium</h3><code>/premium-status</code><code>/premium-code-redeem</code><code>/premium-server-invite</code></div>
+        <div class="command-box"><h3>Bot Owner</h3><code>/premium-code-create</code><code>/premium-code-list</code><code>/premium-code-delete</code><code>/premium-server-panel</code><code>/bot-sperre</code><code>/bot-sperre-entfernen</code></div>
+        <div class="command-box"><h3>Security</h3><code>/admin-lock</code><code>/admin-unlock</code><code>/server-lockdown</code><code>/server-unlockdown</code><code>/delete-roles</code><code>/delete-channels</code></div>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <h2>Null Punkt verwenden</h2>
+      <p>Nutze Null Punkt für Moderation, Sicherheit, Premium-Systeme und Community-Verwaltung.</p>
+      <div class="hero-actions center-actions">
+        <a class="button primary" href="terms.html">Nutzungsbedingungen</a>
+        <a class="button ghost" href="privacy.html">Datenschutzrichtlinie</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Null Punkt. Nicht offiziell mit Discord verbunden.</p>
+    <p><a href="terms.html">Nutzungsbedingungen</a> · <a href="privacy.html">Datenschutz</a></p>
+  </footer>
+</body>
+</html>
